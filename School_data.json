@@ -1,0 +1,53 @@
+{
+    "Students": [
+        {
+            "name": "Aniket",
+            "age": 18,
+            "email": "anikettanwar873@gmail.com",
+            "roll_no": "2630btech0880",
+            "grades": {
+                "subject": 98.89
+            }
+        },
+        {
+            "name": "DEVANSH",
+            "age": 15,
+            "email": "devansh@gmail.com",
+            "roll_no": "12",
+            "grades": {}
+        },
+        {
+            "name": "Aditya",
+            "age": 19,
+            "email": "aditya256@gmail.com",
+            "roll_no": "25",
+            "grades": {
+                "Maths": 98.6
+            }
+        },
+        {
+            "name": "Akshit",
+            "age": 12,
+            "email": "akshit@gmail.com",
+            "roll_no": "256",
+            "grades": {
+                "Mathematics": 98.0,
+                "English": 94.0
+            }
+        }
+    ],
+    "Teachers": [
+        {
+            "name": "kavita",
+            "age": 43,
+            "email": "kavitamrt84@gmail.com",
+            "emp_id": "256",
+            "subjects": "hindi"
+        }
+    ],
+    "Settings": {
+        "school_name": "Millennium Public School",
+        "academic_year": "2026-27",
+        "pass_mark": 40
+    }
+}
